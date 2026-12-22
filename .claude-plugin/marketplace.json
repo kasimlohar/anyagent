@@ -13,10 +13,11 @@
       "source": "./skills",
       "strict": false,
       "skills": [
-        "./bot-system-interview"
+        "./bot-system-interview",
+        "./setup-audit"
       ],
-      "description": "Skills for setting up any always-on agent, built around one common glossary. Starts with bot-system-interview, which interviews you in plain words and hands back one portable setup.",
-      "version": "0.1.0",
+      "description": "Skills for setting up any always-on agent, built around one common glossary: bot-system-interview interviews you in plain words and hands back one portable setup, and setup-audit checks a setup for gaps and risks and hands back a corrected one.",
+      "version": "0.2.0",
       "author": {
         "name": "kasimlohar",
         "url": "https://github.com/kasimlohar"
