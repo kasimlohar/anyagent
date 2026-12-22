@@ -1,30 +1,95 @@
 # bot-system-interview
 
-One interview, one setup, any always-on agent.
+**One interview, one setup, any always-on agent.**
 
-This skill interviews you in plain words about the personal agent you want, then hands back a single setup message you paste into OpenClaw, Hermes, Dusk Bot, OpenAI dots, Grok Bot or any other always-on agent. The agent sets itself up from it.
+[![License: MIT](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
+[![Version](https://img.shields.io/badge/version-0.1.0-0891b2?style=flat-square)](CHANGELOG.md)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-compatible-7C3AED?style=flat-square)](https://agentskills.io)
 
-## Why
+An agent skill that interviews you in plain words about the personal agent you want, then hands back a single setup message you paste into OpenClaw, Hermes, Dusk Bot, OpenAI dots, Grok Bot or any other always-on agent. The agent sets itself up from it.
 
-Every always-on agent calls the same ideas by different names: heartbeat, check-in, cron, routine, MEMORY.md, notes. The setup this skill writes uses one [common glossary](glossary.md), so it isn't tied to any one product. When an agent lacks a feature, the setup says what to use instead.
+You don't need to know what a heartbeat, a cron job or MEMORY.md is. You talk about your life and work; the skill does the translating.
 
-## How to use it
+## Why this exists
 
-1. Copy `skills/bot-system-interview/SKILL.md` into your agent's skills folder (for Claude Code: `.claude/skills/bot-system-interview/SKILL.md`).
-2. Ask your agent: "Interview me about the bot system I want."
-3. Answer the questions. Each one comes with a suggested answer, so "yes to all, except Q3: ..." works.
-4. Paste the setup it gives you into the agent you want to run it on.
+Every always-on agent calls the same ideas by different names: heartbeat, check-in, cron, routine, MEMORY.md, notes. A setup written for one product doesn't carry over to the next.
 
-The agent then reports which pieces it set up, which used a fallback, and which it couldn't set up.
+The setup this skill writes uses one [common glossary](glossary.md) instead of product names, so it isn't tied to any one agent. When an agent lacks a feature, the setup says what to use instead, and the agent reports back which pieces it set up, which used a fallback and which it couldn't set up.
+
+## Install
+
+```bash
+npx skills add kasimlohar/bot-system-interview -g
+```
+
+`-g` installs for every project; leave it off to install into the current one.
+
+| Harness | Lands in | Invoke |
+| --- | --- | --- |
+| Claude Code | `~/.claude/skills/bot-system-interview` | `/bot-system-interview` or "Interview me about the bot system I want" |
+| Codex CLI | `~/.agents/skills/bot-system-interview` | `$bot-system-interview` or describe what you want |
+| Cursor, OpenCode | find the copies above | describe what you want |
+
+<details>
+<summary><strong>As a Claude Code plugin</strong></summary>
+
+```
+/plugin marketplace add kasimlohar/bot-system-interview
+/plugin install bot-system-interview@bot-system-interview
+```
+
+</details>
+
+<details>
+<summary><strong>Claude.ai</strong></summary>
+
+Zip the `skills/bot-system-interview` folder and upload it as a custom skill, as described in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
+
+</details>
+
+<details>
+<summary><strong>By hand, for any agent</strong></summary>
+
+Copy [`skills/bot-system-interview/SKILL.md`](skills/bot-system-interview/SKILL.md) into your agent's skills folder (for Claude Code: `.claude/skills/bot-system-interview/SKILL.md`).
+
+</details>
+
+## How it works
+
+1. **Ask.** Tell your agent: "Interview me about the bot system I want."
+2. **Answer.** Questions come in numbered rounds, each with a suggested answer, so "yes to all, except Q3: ..." works. It never asks for passwords, card numbers or account numbers.
+3. **Paste.** You get one setup message. Paste it into the agent you want to run it on.
+4. **Check.** The agent sets up each piece and reports what it set up, what used a fallback and what it couldn't set up.
+
+See [`examples/`](examples/) for a sample setup message.
 
 ## What the setup covers
 
-Standing instructions, channels, jobs (scheduled tasks, event triggers, wake-up checks), memory rules, connectors, safety (approval gates, read-only mode, credential isolation) and fallbacks.
+| Section | What it holds |
+| --- | --- |
+| Standing instructions | Role, tone, quiet hours, what it never does |
+| Channels | Where you talk to it |
+| Jobs | Each scheduled task, event trigger and wake-up check, with a silent skip when nothing changed |
+| Memory | What goes in profile memory, long-term notes and due-item memory, plus consolidation, decay and correction rules |
+| Connectors | The apps it links to, and computer use for apps with no API |
+| Safety | Approval gates, read-only mode, credential isolation |
+| Fallbacks | What to use for each mechanic the agent lacks |
+
+## Repository layout
+
+```
+skills/bot-system-interview/SKILL.md   the skill itself
+glossary.md                            the common glossary, with what each product calls each term
+examples/                              sample output
+.claude-plugin/                        Claude Code plugin and marketplace manifests
+```
 
 ## Status
 
-v0.1, early. Try it on two different agents and open an issue with what happened.
+v0.1, early. Try it on two different agents and [tell us what happened](https://github.com/kasimlohar/bot-system-interview/issues/new?template=agent-report.yml). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
+
+Product names in the glossary come from public docs and third-party write-ups as of December 2026 and may change.

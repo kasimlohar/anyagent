@@ -1,0 +1,29 @@
+{
+  "name": "bot-system-interview",
+  "owner": {
+    "name": "kasimlohar",
+    "url": "https://github.com/kasimlohar"
+  },
+  "metadata": {
+    "description": "One interview, one setup, any always-on agent."
+  },
+  "plugins": [
+    {
+      "name": "bot-system-interview",
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./bot-system-interview"
+      ],
+      "description": "Interviews you in plain words about the always-on personal agent you want, then hands back one portable setup written in a common glossary.",
+      "version": "0.1.0",
+      "author": {
+        "name": "kasimlohar",
+        "url": "https://github.com/kasimlohar"
+      },
+      "repository": "https://github.com/kasimlohar/bot-system-interview",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bot-system-interview",
+  "version": "0.1.0",
+  "description": "Interviews you in plain words about the always-on personal agent you want, then hands back one portable setup written in a common glossary.",
+  "author": {
+    "name": "kasimlohar",
+    "url": "https://github.com/kasimlohar"
+  },
+  "repository": "https://github.com/kasimlohar/bot-system-interview",
+  "license": "MIT",
+  "keywords": ["agents", "always-on", "personal-agent", "setup", "interview", "glossary", "openclaw", "hermes"]
+}

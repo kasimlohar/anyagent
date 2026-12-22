@@ -1,0 +1,30 @@
+name: Agent report
+description: Tell us how a setup from this skill went on an always-on agent.
+title: "[Report] <agent name>"
+labels: ["agent-report"]
+body:
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent did you paste the setup into?
+      placeholder: OpenClaw, Hermes, Dusk Bot, OpenAI dots, Grok Bot, ...
+    validations:
+      required: true
+  - type: textarea
+    id: set-up
+    attributes:
+      label: What did the agent report it set up, set up with a fallback, or couldn't set up?
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What went wrong or felt confusing?
+  - type: textarea
+    id: glossary
+    attributes:
+      label: Did the agent call any glossary term by another name?
+      description: For example, "it calls a wake-up check a heartbeat". This helps keep glossary.md current.
+  - type: markdown
+    attributes:
+      value: Leave out passwords, account numbers and anything personal from your setup.
