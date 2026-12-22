@@ -1,27 +1,27 @@
 {
-  "name": "bot-system-interview",
+  "name": "anyagent",
   "owner": {
     "name": "kasimlohar",
     "url": "https://github.com/kasimlohar"
   },
   "metadata": {
-    "description": "One interview, one setup, any always-on agent."
+    "description": "Skills for setting up any always-on agent, built around one common glossary."
   },
   "plugins": [
     {
-      "name": "bot-system-interview",
+      "name": "anyagent",
       "source": "./skills",
       "strict": false,
       "skills": [
         "./bot-system-interview"
       ],
-      "description": "Interviews you in plain words about the always-on personal agent you want, then hands back one portable setup written in a common glossary.",
+      "description": "Skills for setting up any always-on agent, built around one common glossary. Starts with bot-system-interview, which interviews you in plain words and hands back one portable setup.",
       "version": "0.1.0",
       "author": {
         "name": "kasimlohar",
         "url": "https://github.com/kasimlohar"
       },
-      "repository": "https://github.com/kasimlohar/bot-system-interview",
+      "repository": "https://github.com/kasimlohar/anyagent",
       "license": "MIT",
       "category": "productivity"
     }

@@ -1,12 +1,12 @@
 # Contributing
 
-Thanks for helping. This repo is one skill: Markdown that an agent reads, plus a glossary. Small, focused changes are the easiest to merge.
+Thanks for helping. anyagent is a set of skills built around one glossary: Markdown that an agent reads. It starts with one skill. Small, focused changes are the easiest to merge.
 
 ## Where each change goes
 
 | You have | Go to |
 | --- | --- |
-| A report from running the setup on an agent | [Agent report issue](https://github.com/kasimlohar/bot-system-interview/issues/new?template=agent-report.yml) |
+| A report from running the setup on an agent | [Agent report issue](https://github.com/kasimlohar/anyagent/issues/new?template=agent-report.yml) |
 | A wrong or missing product name in the glossary | A pull request to [`glossary.md`](glossary.md), with a link to the product's public docs |
 | A change to how the interview works | An issue first, so we can agree on the shape |
 | A new example | A pull request to [`examples/`](examples/), with a made-up person |

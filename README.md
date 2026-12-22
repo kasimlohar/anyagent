@@ -1,10 +1,20 @@
-# bot-system-interview
+# anyagent
 
-**One interview, one setup, any always-on agent.**
+**One setup, any always-on agent.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.1.0-0891b2?style=flat-square)](CHANGELOG.md)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-compatible-7C3AED?style=flat-square)](https://agentskills.io)
+
+Skills for setting up always-on personal agents, built around one [common glossary](glossary.md), so a setup isn't tied to any one product.
+
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| [`bot-system-interview`](skills/bot-system-interview/SKILL.md) | Interviews you in plain words and hands back one setup message for any always-on agent |
+
+## bot-system-interview
 
 An agent skill that interviews you in plain words about the personal agent you want, then hands back a single setup message you paste into OpenClaw, Hermes, Dusk Bot, OpenAI dots, Grok Bot or any other always-on agent. The agent sets itself up from it.
 
@@ -19,7 +29,7 @@ The setup this skill writes uses one [common glossary](glossary.md) instead of p
 ## Install
 
 ```bash
-npx skills add kasimlohar/bot-system-interview -g
+npx skills add kasimlohar/anyagent -g
 ```
 
 `-g` installs for every project; leave it off to install into the current one.
@@ -34,8 +44,8 @@ npx skills add kasimlohar/bot-system-interview -g
 <summary><strong>As a Claude Code plugin</strong></summary>
 
 ```
-/plugin marketplace add kasimlohar/bot-system-interview
-/plugin install bot-system-interview@bot-system-interview
+/plugin marketplace add kasimlohar/anyagent
+/plugin install anyagent@anyagent
 ```
 
 </details>
@@ -86,7 +96,7 @@ examples/                              sample output
 
 ## Status
 
-v0.1, early. Try it on two different agents and [tell us what happened](https://github.com/kasimlohar/bot-system-interview/issues/new?template=agent-report.yml). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help.
+v0.1, early. Try it on two different agents and [tell us what happened](https://github.com/kasimlohar/anyagent/issues/new?template=agent-report.yml). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help.
 
 ## License
 
